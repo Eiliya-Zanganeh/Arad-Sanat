@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="آراد صنعت">
+  <defs>
+    <linearGradient id="g" x1="18" y1="12" x2="110" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#0a0a0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#g)"/>
+  <circle cx="64" cy="52" r="22" fill="none" stroke="#ffffff" stroke-width="8"/>
+  <circle cx="64" cy="52" r="8" fill="#ffffff"/>
+  <path d="M36 94c8-14 20-22 28-22s20 8 28 22" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M22 40h12M94 40h12M64 18v10" stroke="#93c5fd" stroke-width="6" stroke-linecap="round"/>
+</svg>

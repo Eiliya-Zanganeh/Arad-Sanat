@@ -1,0 +1,19 @@
+{
+  "name": "آراد صنعت",
+  "short_name": "آراد صنعت",
+  "description": "خدمات دوربین مدار بسته، دزدگیر و تجهیزات امنیتی",
+  "lang": "fa-IR",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f3f4",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
